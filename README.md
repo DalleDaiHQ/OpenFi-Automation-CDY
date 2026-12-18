@@ -2,7 +2,7 @@
 Automated farming bot for [OpenFi](https://app.open-fi.xyz/) testnet tasks — mint, deposit, borrow, withdraw & more with multi-account and proxy support. Built for serious airdrop hunters.
 
 📢 **Full Guide & Update Post on Telegram:**  
-👉 https://t.me/cryptodai3/2213
+👉 https://t.me/DalleDai
 
 ---
 
@@ -33,11 +33,11 @@ Automated farming bot for [OpenFi](https://app.open-fi.xyz/) testnet tasks — m
 
 1. **Clone this repo:**
    ```bash
-   git clone https://github.com/DalleDai/OpenFi-Automation-CDY.git
-   ````
+   git clone https://github.com/DalleDaiHQ/OpenFi-Automation-CDY.git
+   ```
    ```bash
    cd OpenFi-Automation-CDY
-   ````
+   ```
 
 2. **Install dependencies:**
 
@@ -101,7 +101,7 @@ Make sure your installed library versions match `requirements.txt`.
 ---
 ## Happy Farming! 🚀🌾
 
-*Brought to you by [CryptoDai3](https://t.me/cryptodai3) X [YetiDAO](https://t.me/YetiDAO)*
+*Brought to you by [DalleDai](https://t.me/dalle_dai) X [YetiDAO](https://t.me/YetiDAO)*
 
 ---
 
